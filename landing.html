@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lumière Gastronomique</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "surface": "#141313",
+                            "surface-dim": "#141313",
+                            "on-tertiary-container": "#a07e3a",
+                            "surface-variant": "#353434",
+                            "on-primary": "#313030",
+                            "on-tertiary-fixed": "#261900",
+                            "inverse-on-surface": "#313030",
+                            "tertiary-fixed": "#ffdea5",
+                            "primary-container": "#1a1a1a",
+                            "outline": "#8e9192",
+                            "surface-container-low": "#1c1b1b",
+                            "on-secondary-container": "#c4b6a5",
+                            "secondary-fixed": "#efe0cd",
+                            "tertiary-fixed-dim": "#e9c176",
+                            "on-primary-fixed": "#1c1b1b",
+                            "on-secondary-fixed": "#221a0f",
+                            "on-surface": "#e5e2e1",
+                            "on-error-container": "#ffdad6",
+                            "error": "#ffb4ab",
+                            "on-tertiary": "#412d00",
+                            "surface-container": "#201f1f",
+                            "on-background": "#e5e2e1",
+                            "primary-fixed-dim": "#c8c6c5",
+                            "surface-container-high": "#2b2a2a",
+                            "tertiary": "#e9c176",
+                            "on-secondary-fixed-variant": "#4f4538",
+                            "surface-container-highest": "#353434",
+                            "secondary-container": "#51483a",
+                            "on-primary-container": "#848282",
+                            "secondary": "#d2c4b2",
+                            "on-surface-variant": "#c4c7c7",
+                            "surface-bright": "#3a3939",
+                            "inverse-surface": "#e5e2e1",
+                            "primary-fixed": "#e5e2e1",
+                            "secondary-fixed-dim": "#d2c4b2",
+                            "tertiary-container": "#251800",
+                            "outline-variant": "#444748",
+                            "on-primary-fixed-variant": "#474746",
+                            "inverse-primary": "#5f5e5e",
+                            "surface-container-lowest": "#0e0e0e",
+                            "on-error": "#690005",
+                            "error-container": "#93000a",
+                            "on-tertiary-fixed-variant": "#5d4201",
+                            "on-secondary": "#372f22",
+                            "surface-tint": "#c8c6c5",
+                            "background": "#141313",
+                            "primary": "#c8c6c5"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem"
+                    },
+                    "spacing": {
+                            "container-max": "1200px",
+                            "gutter": "32px",
+                            "unit": "8px",
+                            "margin-mobile": "24px",
+                            "margin-desktop": "80px",
+                            "section-gap": "160px"
+                    },
+                    "fontFamily": {
+                            "display-lg": [
+                                    "Playfair Display"
+                            ],
+                            "display-lg-mobile": [
+                                    "Playfair Display"
+                            ],
+                            "headline-sm": [
+                                    "Playfair Display"
+                            ],
+                            "headline-md": [
+                                    "Playfair Display"
+                            ],
+                            "body-lg": [
+                                    "Montserrat"
+                            ],
+                            "label-caps": [
+                                    "Montserrat"
+                            ],
+                            "body-md": [
+                                    "Montserrat"
+                            ]
+                    },
+                    "fontSize": {
+                            "display-lg": [
+                                    "64px",
+                                    {
+                                            "lineHeight": "1.1",
+                                            "letterSpacing": "-0.02em",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "display-lg-mobile": [
+                                    "40px",
+                                    {
+                                            "lineHeight": "1.2",
+                                            "letterSpacing": "-0.01em",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "headline-sm": [
+                                    "24px",
+                                    {
+                                            "lineHeight": "1.4",
+                                            "fontWeight": "500"
+                                    }
+                            ],
+                            "headline-md": [
+                                    "32px",
+                                    {
+                                            "lineHeight": "1.3",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "body-lg": [
+                                    "18px",
+                                    {
+                                            "lineHeight": "1.6",
+                                            "letterSpacing": "0.01em",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "label-caps": [
+                                    "12px",
+                                    {
+                                            "lineHeight": "1.0",
+                                            "letterSpacing": "0.2em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "body-md": [
+                                    "16px",
+                                    {
+                                            "lineHeight": "1.6",
+                                            "fontWeight": "400"
+                                    }
+                            ]
+                    }
+            },
+                },
+            }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-tertiary selection:text-on-tertiary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-surface/10 backdrop-blur-md border-b border-tertiary/10 shadow-[0_20px_40px_rgba(0,0,0,0.4)] transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit max-w-container-max mx-auto h-20">
+<div class="font-display-lg text-headline-sm text-on-surface tracking-widest uppercase">
+                Lumière
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-label-caps text-label-caps">
+<a class="text-on-surface/70 hover:text-on-surface transition-colors hover:scale-105 transition-transform duration-300" href="#">Experience</a>
+<a class="text-tertiary border-b border-tertiary pb-1 hover:scale-105 transition-transform duration-300" href="#">Menu</a>
+<a class="text-on-surface/70 hover:text-on-surface transition-colors hover:scale-105 transition-transform duration-300" href="#">Private Dining</a>
+<a class="text-on-surface/70 hover:text-on-surface transition-colors hover:scale-105 transition-transform duration-300" href="#">Reservations</a>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center justify-center text-center">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full opacity-60" data-alt="A luxurious high-end restaurant interior featuring deep wood paneling, warm ambient lighting from elegant chandeliers and brass table lamps. The tables are dressed with crisp white linens, fine crystal glassware, and polished silver cutlery. The mood is sophisticated, exclusive, and intimate, embodying a premium fine-dining aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBS5kVtAr56uEcFAWP7ewF1KxX2XeqOLr7PkjVYmVscL4WFHS7nn7b1bEBJUZ_QL_srOPmhWJ7k4jsHuNtLx7COvbw7KjJlMYWmLFKD17rYdKYmivQkFaFiV9WxMKLzVAePLO6eBSNVCwkOGkXUnmh9kz_VbHtWrg-_jrGQKTHUYIF8qubKqX1naCQmYEuTHttdZ8uYWxc894HWxSJQUF62kOMWe6IqhU9SEWPOuI-YjmeDpViQVQAW')"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-surface/80 via-surface/40 to-surface"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto flex flex-col items-center gap-8">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface leading-tight">
+                El Arte del Sabor Sublime
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface/80 max-w-2xl">
+                Una experiencia gastronómica exclusiva donde la tradición se encuentra con la vanguardia.
+            </p>
+<button class="mt-8 bg-tertiary text-on-tertiary px-8 py-4 rounded hover:scale-105 transition-transform duration-300 shadow-[0_20px_40px_rgba(0,0,0,0.4)] font-label-caps text-label-caps tracking-widest" onclick="alert('Presionaste el botón')">
+                Descubrir Menú
+            </button>
+</div>
+</header>
+<!-- Features Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface relative z-20">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface-container p-8 border-t border-l border-tertiary/15 shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:-translate-y-2 transition-transform duration-500 rounded-lg group">
+<div class="mb-6 h-12 w-12 opacity-80 group-hover:opacity-100 transition-opacity">
+<img class="w-full h-full object-contain" data-alt="A minimalist icon of fresh ingredients rendered in muted gold (#C5A059), set against a dark charcoal background. The design is sleek and luxurious, representing farm-to-table quality in a fine-dining context." src="https://lh3.googleusercontent.com/aida/AP1WRLs4FCIY2qevtHZtNh2FpEyp4zVzhH9jH3pD6g3tyOaGCuZs5la5QV76fs4ztdDPpNKfKH8hcf6te-jof0jLsbnNzBmBP9Aw36eNOc2S1XXnNLv8mYP9dBGwLwp7OEEouqPxCs6IayXlxzIO4PVkInmVIbFGgGa86iVbnQeq6otjy_nYG5qHxtheSHDSeodTaGCjD238kK-Ojurx6_YpF_FkRmAVsnJ8-7sysQAJCxNQzgjNakafdhik6fo"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-4">Ingredientes de Origen</h3>
+<p class="font-body-md text-body-md text-on-surface/70 leading-relaxed">
+                        Seleccionamos cada elemento de productores locales y sostenibles para garantizar frescura absoluta.
+                    </p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container p-8 border-t border-l border-tertiary/15 shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:-translate-y-2 transition-transform duration-500 rounded-lg group">
+<div class="mb-6 h-12 w-12 opacity-80 group-hover:opacity-100 transition-opacity">
+<img class="w-full h-full object-contain" data-alt="A sleek, minimalist icon of a chef's hat or culinary art symbol, rendered in elegant muted gold (#C5A059) on a deep charcoal background, conveying culinary mastery and sophistication." src="https://lh3.googleusercontent.com/aida/AP1WRLuXEnReKp8HRszYNOP4fRAwuF4inGw8WV1KmpdRdjC5Z9zM6YhDOE_KzdBv4j5lix_ME79tR5hGB-zA44SYnhkzAVljknTHs896BifSBIDgsjryqMILBnWL-VRh0rLdEQpi-AJLzKZ6Nl-Ul-qAkcqstfoUpIvjpHb7hKfDO33OM8X3dWt0NWSiqT4FRaf8OUx8ycrPhyNXxjdNORpcmijMxElt7WyZKgcKrdSjryMBTzLxalSH3EebPVY"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-4">Cocina de Autor</h3>
+<p class="font-body-md text-body-md text-on-surface/70 leading-relaxed">
+                        Nuestros chefs transforman lo cotidiano en obras de arte culinarias que deleitan los sentidos.
+                    </p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container p-8 border-t border-l border-tertiary/15 shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:-translate-y-2 transition-transform duration-500 rounded-lg group">
+<div class="mb-6 h-12 w-12 opacity-80 group-hover:opacity-100 transition-opacity">
+<img class="w-full h-full object-contain" data-alt="An abstract, minimalist icon representing an elegant atmosphere or sparkles, rendered in sophisticated muted gold (#C5A059) against a dark charcoal background, evoking an exclusive and refined dining environment." src="https://lh3.googleusercontent.com/aida/AP1WRLs9ls06qZvGgz1z12RVMO9gEws4nJhXmI4RwKgMI4agp02MGCthAZE2BquYLKwOqsWiBKeeqP_kfTFke2Yy8bbiNpERrfXuJMoU2T1vU9Zwog-EuWvJLeoMTw6m-oWHXcZz5974cBes3IDXawO4Na6EhnM_q7QZyfKpJJxV-8jA6j6vPlrfvYkUCcp-yjcuN-nyDctbV245T7_i6Rg0ugJC1Um8gghzYa3fgbNWc400vSWU8RtTHZHVY00"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-4">Ambiente Exclusivo</h3>
+<p class="font-body-md text-body-md text-on-surface/70 leading-relaxed">
+                        Un refugio de sofisticación diseñado para disfrutar de momentos inolvidables en la mejor compañía.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full py-section-gap border-t border-outline-variant/20 relative z-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center md:text-left">
+<div class="flex flex-col items-center md:items-start justify-center gap-4">
+<span class="font-display-lg text-headline-md text-tertiary uppercase tracking-widest">
+                    Lumière
+                </span>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                    © 2024 Lumière Gastronomique. All rights reserved.
+                </p>
+</div>
+<div class="flex flex-col items-center md:items-end justify-center md:col-span-2">
+<div class="flex flex-col md:flex-row gap-6 md:gap-12 font-body-md text-body-md text-on-surface-variant">
+<a class="hover:text-tertiary-fixed-dim transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="hover:text-tertiary-fixed-dim transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="hover:text-tertiary-fixed-dim transition-colors opacity-80 hover:opacity-100" href="#">Press Kit</a>
+<a class="hover:text-tertiary-fixed-dim transition-colors opacity-80 hover:opacity-100" href="#">Careers</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
