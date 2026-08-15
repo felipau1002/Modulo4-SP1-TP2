@@ -1,1 +1,178 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
 @import "tailwindcss";
+
+@theme {
+  /* Colores base */
+  --color-surface: #141313;
+  --color-surface-variant: #353434;
+  --color-surface-container: #201f1f;
+  --color-surface-container-strong: #1a1a1a;
+  --color-on-surface: #f5e6d3;
+  --color-on-surface-soft: rgba(245, 230, 211, 0.7);
+
+  --color-primary: #c5a059;
+  --color-primary-soft: rgba(197, 160, 89, 0.2);
+  --color-secondary: #f5e6d3;
+  --color-white: #ffffff;
+
+  /* Tipografías */
+  --font-display: "Playfair Display", serif;
+  --font-body: "Montserrat", sans-serif;
+
+  /* Tipografía custom */
+  --text-display-lg: 64px;
+  --text-display-lg--line-height: 1.1;
+  --text-display-lg--font-weight: 700;
+
+  --text-headline-sm: 24px;
+  --text-headline-sm--line-height: 1.4;
+  --text-headline-sm--font-weight: 600;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 1.6;
+  --text-body-md--font-weight: 400;
+
+  --text-label-caps: 12px;
+  --text-label-caps--line-height: 1;
+  --text-label-caps--letter-spacing: 0.2em;
+  --text-label-caps--font-weight: 600;
+
+  /* Spacing */
+  --spacing-section-gap: 160px;
+  --spacing-gutter: 32px;
+  --spacing-margin-mobile: 24px;
+  --spacing-margin-desktop: 80px;
+
+  /* Radius / border */
+  --radius-lg: 0.5rem;
+  --radius-md: 0.375rem;
+  --shadow-card: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+:root {
+  --surface: var(--color-surface);
+  --surface-dim: var(--color-surface-dim);
+  --surface-bright: var(--color-surface-bright);
+  --surface-container-lowest: var(--color-surface-container-lowest);
+  --surface-container-low: var(--color-surface-container-low);
+  --surface-container: var(--color-surface-container);
+  --surface-container-high: var(--color-surface-container-high);
+  --surface-container-highest: var(--color-surface-container-highest);
+  --on-surface: var(--color-on-surface);
+  --on-surface-variant: var(--color-on-surface-variant);
+  --inverse-surface: var(--color-inverse-surface);
+  --inverse-on-surface: var(--color-inverse-on-surface);
+  --outline: var(--color-outline);
+  --outline-variant: var(--color-outline-variant);
+  --surface-tint: var(--color-surface-tint);
+  --primary: var(--color-primary);
+  --secondary: var(--color-secondary);
+  --tertiary: var(--color-tertiary);
+  --background: var(--color-background);
+  --on-background: var(--color-on-background);
+
+  --container-max: 1200px;
+  --gutter: 32px;
+  --section-gap: 160px;
+  --margin-desktop: 80px;
+  --margin-mobile: 24px;
+
+  --glass-blur: 12px;
+  --glass-opacity: 0.1;
+  --glass-border: rgba(245, 230, 211, 0.15);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .container-shell {
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  .section-gap {
+    margin-top: var(--section-gap);
+  }
+
+  .card-soft {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(245, 230, 211, 0.15);
+    box-shadow: var(--shadow-card);
+  }
+
+  .glass-nav {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(245, 230, 211, 0.1);
+  }
+
+  .btn-primary {
+    background-color: var(--color-secondary);
+    color: var(--color-on-secondary);
+    border-radius: var(--radius-default);
+    border: none;
+    box-shadow: var(--shadow-card);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .btn-primary:hover {
+    transform: scale(1.02);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius-default);
+  }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--color-primary);
+    border: 1px solid rgba(245, 230, 211, 0.5);
+    border-radius: var(--radius-default);
+  }
+
+  .input-underline {
+    border-bottom: 1px solid var(--color-primary);
+    border-radius: 0;
+  }
+
+  .input-underline:focus {
+    border-bottom-color: var(--color-secondary);
+  }
+
+  .menu-price {
+    color: var(--color-tertiary);
+  }
+}
