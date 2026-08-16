@@ -7,7 +7,7 @@ const Hero = () => {
   return (
     <header className="relative h-screen flex items-center justify-center text-center">
         <div className="absolute inset-0 z-0">
-            <div className="bg-cover bg-center w-full h-full opacity-60" data-alt="A luxurious high-end restaurant interior featuring deep wood paneling, warm ambient lighting from elegant chandeliers and brass table lamps. The tables are dressed with crisp white linens, fine crystal glassware, and polished silver cutlery. The mood is sophisticated, exclusive, and intimate, embodying a premium fine-dining aesthetic." style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuBS5kVtAr56uEcFAWP7ewF1KxX2XeqOLr7PkjVYmVscL4WFHS7nn7b1bEBJUZ_QL_srOPmhWJ7k4jsHuNtLx7COvbw7KjJlMYWmLFKD17rYdKYmivQkFaFiV9WxMKLzVAePLO6eBSNVCwkOGkXUnmh9kz_VbHtWrg-_jrGQKTHUYIF8qubKqX1naCQmYEuTHttdZ8uYWxc894HWxSJQUF62kOMWe6IqhU9SEWPOuI-YjmeDpViQVQAW')" }}></div>
+            <div className="bg-cover bg-center w-full h-full opacity-60" data-alt="Imágen restaurante." style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuBS5kVtAr56uEcFAWP7ewF1KxX2XeqOLr7PkjVYmVscL4WFHS7nn7b1bEBJUZ_QL_srOPmhWJ7k4jsHuNtLx7COvbw7KjJlMYWmLFKD17rYdKYmivQkFaFiV9WxMKLzVAePLO6eBSNVCwkOGkXUnmh9kz_VbHtWrg-_jrGQKTHUYIF8qubKqX1naCQmYEuTHttdZ8uYWxc894HWxSJQUF62kOMWe6IqhU9SEWPOuI-YjmeDpViQVQAW')" }}></div>
             <div className="absolute inset-0 bg-linear-to-b from-surface/80 via-surface/40 to-surface"></div>
         </div>
         <div className="relative z-10 px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto flex flex-col items-center gap-8">

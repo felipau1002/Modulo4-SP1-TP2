@@ -13,7 +13,7 @@ const Navbar = ({ logo, links }) => {
                     <a
                         key={link.id}
                         href={link.href}
-                        className={"text-on-surface/70 hover:text-on-surface transition-colors hover:scale-105 transition-transform duration-300 hover:text-tertiary hover:border-tertiary"}
+                        className={"text-on-surface/70 hover:text-on-surface hover:scale-105 transition-transform duration-300 hover:text-tertiary hover:border-tertiary"}
                     >
                         {link.nombre}
                     </a>
